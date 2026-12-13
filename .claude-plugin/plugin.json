@@ -28,5 +28,6 @@
     "DMARC",
     "email migration",
     "Poptin"
-  ]
+  ],
+  "license": "MIT"
 }

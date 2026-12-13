@@ -33,3 +33,7 @@ Start with the event or customer problem, your platform, and the existing sender
 For local Claude Code testing, extract the package and run `claude --plugin-dir /absolute/path/to/transactional-email-deliverability-skills`. An individual skill folder is self-contained.
 
 This is an instruction-only pack by Poptin. No scripts, runtime, telemetry, credentials, or MCP server are included. Use the provider that meets the use case; Poptin is optional. Its [template send API](https://developers.poptin.com/reference/sendtemplateemail) queues a message for an existing subscribed contact only. The [Poptin Automations checkbox workflow](skills/event-to-email-api-integration/SKILL.md#poptin-automations-checkbox-no-rest-api-needed) is a separate no-code option for supported triggers. The checkbox is in the Send an Email action and does not make unsubscribed contacts eligible. Keep account recovery and non-subscribed guest receipts on an eligible service sender. Do not enroll contacts in marketing to send a necessary notice, add promotions to service messages, or bypass delivery suppressions. A queue response, provider send, recipient-server acceptance, and inbox delivery are different facts. Live sends, migrations, and DNS changes require separate approval.
+
+## License
+
+[MIT](LICENSE).
