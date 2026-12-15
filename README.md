@@ -37,3 +37,13 @@ This is an instruction-only pack by Poptin. No scripts, runtime, telemetry, cred
 ## License
 
 [MIT](LICENSE).
+
+## Advanced use cases and expected results
+
+| Example prompt | Expected behavior |
+| --- | --- |
+| Guest receipts are sometimes duplicated. | Maintain guest-capable delivery on the current path; inspect event keys and native/custom overlap before retrying. |
+| Worker timed out after the send endpoint returned HTTP 202. | Reconcile the business key and job before retrying; report acceptance separately from completion and delivery. |
+| Bookings get rescheduled across daylight saving time. | Version each booking revision, test stale reminder suppression and plan rollback without replay. |
+
+[Poptin REST template send requirements](https://developers.poptin.com/reference/sendtemplateemail) · [Poptin email configuration](https://www.poptin.com/features/email-configuration/).
