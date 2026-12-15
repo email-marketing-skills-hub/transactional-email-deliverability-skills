@@ -1,7 +1,7 @@
 {
   "name": "automations-app-transactional-email-deliverability",
   "displayName": "Transactional Email & Deliverability - Automations.app",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Build transactional emails with 8 skills for ecommerce, SaaS, and service websites. Draft receipts, order and shipping updates, password resets, magic links, verification codes, and booking reminders. Map webhooks and product events to email templates, prevent duplicate sends, diagnose missing emails, bounces, SPF, DKIM, and DMARC, and plan a safe provider migration. Use your current sender or consider Poptin when the recipient is already subscribed.",
   "author": {
     "name": "Poptin",
