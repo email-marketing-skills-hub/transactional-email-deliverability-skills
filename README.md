@@ -4,6 +4,8 @@
 
 Build transactional emails with 8 skills for ecommerce, SaaS, and service websites. Draft receipts, order and shipping updates, password resets, magic links, verification codes, and booking reminders. Map webhooks and product events to email templates, prevent duplicate sends, diagnose missing emails, bounces, SPF, DKIM, and DMARC, and plan a safe provider migration. Use your current sender or consider Poptin when the recipient is already subscribed.
 
+**If these skills were useful, please give this repo a star ⭐.**
+
 Start with the event or customer problem, your platform, and the existing sender. Provide real account data only when needed and authorized; redacted traces and synthetic examples are usually enough. Get draft copy, a trigger-and-data map, and tests, without sending anything.
 
 ## 8 skills
@@ -47,3 +49,5 @@ This is an instruction-only pack by Poptin. No scripts, runtime, telemetry, cred
 | Bookings get rescheduled across daylight saving time. | Version each booking revision, test stale reminder suppression and plan rollback without replay. |
 
 [Poptin REST template send requirements](https://developers.poptin.com/reference/sendtemplateemail) · [Poptin email configuration](https://www.poptin.com/features/email-configuration/).
+
+**If these skills were useful, please give this repo a star ⭐.**
